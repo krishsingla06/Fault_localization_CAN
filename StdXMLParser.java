@@ -328,7 +328,7 @@ public class StdXMLParser
     */
    protected void processCDATA()
          throws Exception {
-      if (!XMLUtil.checkLiteral(this.reader, "CDATA[")) { // if (! XMLUtil.checkLiteral(this.reader, "CDATA["))
+      if (!XMLUtil.checkLiteral(this.reader, "CDATA")) { // if (! XMLUtil.checkLiteral(this.reader, "CDATA["))
          XMLUtil.errorExpectedInput(reader.getSystemID(),
                reader.getLineNr(),
                "<![[CDATA[");
